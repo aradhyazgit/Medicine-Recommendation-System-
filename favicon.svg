@@ -1,0 +1,26 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg width="250" height="250" viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Health Care Centre Icon">
+  <defs>
+    <style>
+      .red { fill: #E53935; }
+      .white { fill: #FFFFFF; }
+      .black { fill: #1C1C1C; }
+      .stroke-black { stroke: #1C1C1C; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.15"></feDropShadow>
+    </filter>
+  </defs>
+
+  <!-- Red circular background -->
+  <circle cx="125" cy="125" r="100" class="red" filter="url(#shadow)"></circle>
+
+  <!-- White medical cross -->
+  <rect x="105" y="65" width="40" height="120" rx="6" class="white"></rect>
+  <rect x="65" y="105" width="120" height="40" rx="6" class="white"></rect>
+
+  <!-- Black ECG pulse line (heartbeat) -->
+  <path d="M70 125 L95 125 L105 140 L115 110 L125 140 L135 120 L145 130 L160 125 L180 125" class="stroke-black" fill="none"></path>
+
+  <!-- White ring border for definition -->
+  </svg>
